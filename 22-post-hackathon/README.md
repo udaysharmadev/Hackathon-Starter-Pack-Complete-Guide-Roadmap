@@ -181,6 +181,16 @@ If you're serious about turning your hackathon project into a startup, accelerat
 - **Local accelerators** — Often easier to get into, great for first-time founders
 - ** Indie Hackers community** — Not an accelerator, but great for bootstrapped founders
 
+**Before you send a demo**
+
+- Confirm the team is comfortable sharing the demo. Remove any credentials or real user data.
+- Write down what one person tried, where they needed help, and what changed after your fix.
+- Check the application page for what the program provides, what it asks for in return, and whether a deck is needed.
+
+For example, “A volunteer tried to reserve a tool, missed the return date, and chose the wrong week. We moved the date next to the button and tried again.”
+
+[Creditable](https://creditable.vc/apply) accepts a short project summary and an optional demo or deck. Applying is free. Its proposed 7% equity partnership includes a funded $200/month AI plan, network access and help applying for eligible credits under a separate signed agreement.
+
 **Pro tip:** Apply to multiple programs. Each application is also practice for refining your pitch.
 
 ---
